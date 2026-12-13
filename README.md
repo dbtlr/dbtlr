@@ -1,24 +1,28 @@
-### Hi there 👋
+### Hi, I’m Drew.
 
-I'm a father, an engineer, and a builder of tools. After 20 years shipping
-production systems I now spend my time fixed on the question: **what does
-developer tooling look like when coding agents are first-class users?**
+I’m a software engineer in Brooklyn. I’ve spent much of my career leading
+distributed teams, and I’ve never gotten very far from the code. These days I
+build tools for working with coding agents, from the first project plan to the
+machines that run the code.
 
-### The ecosystem
+### Tools I built
 
-My open-source work centers on building deterministic systems for agents and humans to collaborate.
+| Tool | What it’s for | Status |
+| ---- | ------------- | ------ |
+| [**Mimir**](https://github.com/dbtlr/mimir) | I plan with agents in Mimir. They record what we chose and why, so the next agent can look up just what it needs. | Active |
+| [**Loom**](https://github.com/dbtlr/loomcli) | My framework for agent-first CLIs. The tools look familiar to people, and agents can do more in fewer calls. | Active |
+| [**Heimdall**](https://github.com/dbtlr/heimdall) | Shows me how my fleet is running and alerts me when something needs attention. | Active |
+| [**Handspike**](https://dbtlr.com/projects/handspike/) | My agents use it to build and update the fleet. Every change starts with a plan and leaves an audit trail. | Early |
+| [**Odin**](https://github.com/dbtlr/odin) | A self-hosted agent harness. I’m building its first agent to be my chief of staff. | Early |
+| [**Hugi**](https://github.com/dbtlr/hugi) | Runs macOS checks in fresh virtual machines on your own Mac and reports the results to GitHub. | Active |
+| [**Muninn**](https://github.com/dbtlr/muninn) | Gives each draft an agent makes a lasting link, with a gallery for browsing revisions. | Pre-alpha |
+| [**Norn**](https://github.com/dbtlr/norn-next) | Queries and checks Markdown notes against rules you define. | Early |
+| [**Skald**](https://github.com/dbtlr/skald) | Drafts commit messages and pull requests from your diff, without leaving the terminal. | Active |
 
-| Tool | What it does |
-| ---- | ------------ |
-| [**norn**](https://github.com/dbtlr/norn) (Rust) | Your Markdown vault as a deterministic, queryable graph. Schema validation, drift detection, plan/apply repair — built for shells, scripts, and agents. |
-| [**mimir**](https://github.com/dbtlr/mimir) (TypeScript) | Work state — projects, tasks, artifacts — build on top of norn. A cli/mcp service for agents to keep track of work and annotate progress. It builds a working memory layer for agents of both what has been done, as well as what still needs to be completed.
-| [**skald**](https://github.com/dbtlr/skald) (Rust) | AI-powered git CLI — commit messages and PR descriptions from your diff, with multi-provider support (Claude, Codex, Gemini, Copilot). |
-
-### What I work with
-
-TypeScript · React · Claude Code & MCP · PostgreSQL/SQLite · Rust · Python
+Each tool has a story with a working example on the
+[tool shelf](https://dbtlr.com/projects/).
 
 ### Elsewhere
 
-✍️ I (will one day soon) write at [dbtlr.com](https://dbtlr.com) ·
-💼 [linkedin.com/in/drewbutler](https://www.linkedin.com/in/drewbutler/)
+[dbtlr.com](https://dbtlr.com) · [hi@dbtlr.com](mailto:hi@dbtlr.com) ·
+[LinkedIn](https://www.linkedin.com/in/drewbutler/)
