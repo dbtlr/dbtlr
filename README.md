@@ -13,6 +13,6 @@ and I still write code. These days I build tools for working with coding agents.
 
 [<img src="assets/heimdall.svg" align="left" width="52" height="52" alt="">**Heimdall**](https://github.com/dbtlr/heimdall)<br>Shows what was running on my machines when a build slowed down.
 
-[See all ten tools on dbtlr.com](https://dbtlr.com/projects/)
+[See everything I'm building on dbtlr.com](https://dbtlr.com/projects/)
 
 [hi@dbtlr.com](mailto:hi@dbtlr.com) · [LinkedIn](https://www.linkedin.com/in/drewbutler/)
